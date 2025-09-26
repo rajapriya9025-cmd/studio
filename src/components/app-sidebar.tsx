@@ -48,9 +48,9 @@ export default function AppSidebar() {
               <SidebarMenuItem key={item.href}>
                 <Link href={item.href} passHref asChild>
                   <SidebarMenuButton
-                    as="a"
                     isActive={pathname === item.href}
                     tooltip={item.label}
+                    as="a"
                   >
                     <item.icon />
                     <span>{item.label}</span>
